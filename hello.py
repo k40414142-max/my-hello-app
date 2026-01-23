@@ -9,7 +9,7 @@ def say_hello():
     else:
         messagebox.showwarning("경고", "이름을 입력해주세요!")
 
-# 1. 메인 창 만들기
+# 1. 메인 창 만들기에용
 root = tk.Tk()
 root.title("나의 첫 인사 앱")
 root.geometry("300x200") # 창 크기 설정
